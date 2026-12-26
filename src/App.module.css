@@ -1,0 +1,41 @@
+.app {
+  padding: 30px;
+  background: #f1f5f9;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.app h1 {
+  text-align: center;
+}
+
+.app form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin: 20px auto;
+}
+
+.app input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.app button {
+  padding: 10px;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}

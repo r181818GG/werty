@@ -1,0 +1,18 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Наушники",
+      "price": 1500,
+      "description": "Хорошие наушники",
+      "image": "https://placehold.co/200x150"
+    },
+    {
+      "id": "2",
+      "name": "Телефон",
+      "price": 15000,
+      "description": "Новый телефон",
+      "image": "https://placehold.co/200x150"
+    }
+  ]
+}
